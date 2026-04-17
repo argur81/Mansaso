@@ -1,0 +1,783 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no" />
+    <title>만사소 아카데미</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <script type="text/javascript" src="scripts/jquery-1.10.2.min.js"></script>
+    <script type="text/javascript" src="scripts/common.js"></script>
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <article>
+                <div class="top_cnt">
+                    <a href="#" class="mo_menu"><img src="images/common/menu.svg"/></a>
+                    <h1 class="logo">
+                        <a href="/"><img src="images/common/logo.svg"/></a>
+                    </h1>
+                    <div class="util">
+                        <ul class="go_page">
+                            <li><a href="#"><img src="images/common/logo_planet.svg"/></a></li>
+                            <li><a href="#">마이페이지</a></li>
+                            <li><a href="#">로그인</a></li>
+                            <li><a href="#">회원가입</a></li>
+                        </ul>
+                        <ul class="icon_btn">
+                            <li><a href="#" class="search">검색</a></li>
+                            <li><a href="#" class="login">로그인</a></li>
+                            <li><a href="#" class="alarm">알람</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <nav>
+                    <div class="gnb">
+                        <ul class="menu_list">
+                            <li>
+                                <a href="#" class="alarm">아카데미</a>
+                                <div class="drop_wrap">
+                                    <a href="#">매장운영</a>
+                                    <a href="#">인력채용</a>
+                                    <a href="#">세무·법률</a>
+                                    <a href="#">마케팅</a>
+                                    <a href="#">트랜드·통계</a>
+                                    <a href="#">기타</a>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="#">만렙노하우</a>
+                                <div class="drop_wrap">
+                                    <a href="#">월간 만렙 사장님</a>
+                                    <a href="#">만렙 사장님 지원</a>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="#">홍보</a>
+                                <div class="drop_wrap">
+                                    <a href="#">매장운영</a>
+                                    <a href="#">인력채용</a>
+                                    <a href="#">세무·법률</a>
+                                    <a href="#">마케팅</a>
+                                    <a href="#">트랜드·통계</a>
+                                    <a href="#">기타</a>
+                                </div>
+                            </li>
+                            <li><a href="#">사장님지원</a></li>
+                            <li><a href="#">이벤트</a></li>
+                        </ul>
+                    </div>
+                    <div class="latest_menu">
+                        <h6>최근 검색어</h6>
+                        <div class="menu_list">
+                            <a href="#">노하우</a>
+                            <a href="#">가을메뉴</a>
+                            <a href="#">매장운영</a>
+                            <a href="#">주방도구</a>
+                            <a href="#">커피</a>
+                            <a href="#">인스타그램</a>
+                        </div>
+                    </div>
+                </nav>
+            </article>
+            <div class="search_wrap">
+                <section>
+                    <article>
+                        <a href="/" class="logo"><img src="images/common/logo.svg" /></a>
+                        <div class="cntnt">
+                            <!--검색-->
+                            <form class="keyword">
+                                <fieldset>
+                                    <a href="#" class="arrow"><img src="images/common/search_arrow_mo.png"></a>
+                                    <input type="text" placeholder="검색어를 입력하세요."/>
+                                    <button type="button">검색</button>
+                                </fieldset>
+                                <a href="#" class="close">닫기</a>
+                            </form>
+                            <!--//검색-->
+                            <div class="data">
+                                <!--최근 검색어-->
+                                <div class="latest">
+                                    <h4 class="tit">최근 검색어 <a href="#">전체 삭제</a></h4>
+                                    <div class="list">
+                                        <div class="button">
+                                            <span>
+                                                <a href="#">교육</a>
+                                                <i class="del">삭제</i>
+                                            </span>
+                                        </div>
+                                        <div class="button">
+                                            <span>
+                                                <a href="#">추천 검색어1</a>
+                                                <i class="del">삭제</i>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--//최근 검색어-->
+                                <!--추천 검색어-->
+                                <div class="recommend">
+                                    <h4 class="tit">추천 검색어</h4>
+                                    <div class="list">
+                                        <a href="#"><i class="no"></i>교육</a>
+                                    </div>
+                                </div>
+                                <!--//추천 검색어-->
+                            </div>
+                            <div class="menu_footer">
+                                <div class="link">
+                                    <a href="#">SK 플래닛 소개</a>
+                                    <a href="#">만사소 이용약관</a>
+                                    <a href="#">개인정보처리방침</a>
+                                </div>
+                                <p class="copy">Copyright © 2022 SK Planet. ALL Right Reserved.</p>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+                <div class="bg"></div>
+            </div>
+            <!--Mobile GNB-->
+            <div class="mobileGNB">
+                <!--상단-->
+                <div class="top_ctrls">
+                    <div class="left">
+                        <a href="/" class="home"><img src="images/common/icon_home.svg"/></a>
+                        <a href="#">로그인</a>
+                        <a href="#">회원가입</a>
+                    </div>
+                    <div class="right">
+                        <a href="#" class="search">검색</a>
+                        <a href="#" class="close">닫기</a>
+                    </div>
+                </div>
+                <!--//상단-->
+                <!--로그인 여부-->
+                <div class="log_check">
+                    <button type="button">로그인 해주세요</button>
+                </div>
+                <!--//로그인 여부-->
+                <div class="menu_wrap"></div>
+                <!--하단-->
+                <div class="bottom_cnt">
+                    <div class="fam">
+                        <a href="#" class="first">FAMILY SITE <img src="images/common/icon_familysite_arrow.png" /></a>
+                        <div class="list_wrap">
+                            <div>
+                                <a href="#">Family site 1</a>
+                                <a href="#">Family site 2</a>
+                                <a href="#">Family site 3</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="links">
+                        <a href="#">SK 플래닛 소개</a>
+                        <a href="#">만사소 이용약관</a>
+                        <a href="#" class="point">개인정보처리방침</a>
+                    </div>
+                    <div class="copyright">COPYRIGHT © 2022 SK Planet. ALL RIGHT RESERVED.</div>
+                </div>
+                <!--//하단-->
+            </div>
+            <!--//Mobile GNB-->
+        </header>
+        <link rel="stylesheet" type="text/css" href="css/swiper-bundle.min.css" />
+        <script type="text/javascript" src="scripts/swiper-bundle.min.js"></script>
+        <script type="text/javascript" src="scripts/main.js"></script>
+        <div id="container" class="main">
+            <section>
+                <!--상단배너-->
+                <article class="top_banner">
+                    <!--메인배너-->
+                    <div class="main_ban">
+                        <div class="slider">
+                            <ul class="swiper-wrapper">
+                                <!--Set-->
+                                <li class="swiper-slide">
+                                    <a href="#">
+                                        <h5 class="text">신규 가입시 무 조 건</h5>
+                                        <h4 class="text point">강력한 50% 쿠폰 혜택!</h4>
+                                        <h6 class="text_sub">신규 가입하고 혜택받으세요.</h6>
+                                    </a>
+                                    <img src="images/sample/main_top_banner.png" class="pc"/>
+                                    <img src="images/sample/main_top_banner_mo.png" class="mo"/>
+                                </li>
+                                <!--//Set-->
+                                <!--Set-->
+                                <li class="swiper-slide">
+                                    <a href="#">
+                                        <h5 class="text">신규 가입시 무 조 건</h5>
+                                        <h4 class="text point">강력한 50% 쿠폰 혜택!</h4>
+                                        <h6 class="text_sub">신규 가입하고 혜택받으세요.</h6>
+                                    </a>
+                                    <img src="images/sample/main_top_banner.png" class="pc" />
+                                    <img src="images/sample/main_top_banner_mo.png" class="mo" />
+                                </li>
+                                <!--//Set-->
+                            </ul>
+                            <div class="ctrl">
+                                <div class="page">
+                                    <div class="num"></div>
+                                    <div class="progress"><span></span></div>
+                                </div>
+                                <div class="btn">
+                                    <a href="#" class="prev"><img src="images/main/banner_arrow_prev.svg"/></a>
+                                    <a href="#" class="next"><img src="images/main/banner_arrow_next.svg"/></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--//메인배너-->
+                    <!--정보배너-->
+                    <div class="info_ban">
+                        <a href="#">
+                            <i><span>만사소 소개</span></i>
+                            <div>
+                                <p><span>만사소 소개</span>만사소의다양한 혜택을<br/>지금 알아보세요</p>
+                                <span class="img"><img src="images/main/info_ban_01.svg"/></span>
+                            </div>
+                        </a>
+                        <a href="#">
+                            <i><span>세무ㆍ법률</span></i>
+                            <div>
+                                <p><span>세무ㆍ법률</span>소상공인창업 및 성장을 위한<br/>만나소 혜택을 지원합니다. </p>
+                                <span class="img"><img src="images/main/info_ban_02.svg"/></span>
+                            </div>
+                        </a>
+                    </div>
+                    <!--//정보배너-->
+                </article>
+                <!--//상단배너-->
+                <!--바로가기-->
+                <article class="direct_menu">
+                    <h5>만사소에<br/>처음오셨나요?<span>만사소에서 쉽고 빠르게 도와드릴게요.</span></h5>
+                    <div class="btns">
+                        <a href="#"><i><img src="images/main/direc_btn_01.svg"/></i><span>매장운영</span></a>
+                        <a href="#"><i><img src="images/main/direc_btn_02.svg"/></i><span>인재채용</span></a>
+                        <a href="#"><i><img src="images/main/direc_btn_03.svg"/></i><span>마케팅</span></a>
+                        <a href="#"><i><img src="images/main/direc_btn_04.svg"/></i><span>트렌드ㆍ운영</span></a>
+                        <a href="#"><i><img src="images/main/direc_btn_06.svg"/></i><span>세무ㆍ법률</span></a>
+                    </div>
+                </article>
+                <!--//바로가기-->
+                <!--추천강의-->
+                <article class="recommend_edu slider_area">
+                    <h5 class="comm_tit"><a href="#">사장님께 필요한 추천</a></h5>
+                    <ul class="tab_menu">
+                        <li><a href="#all" class="on">전체</a></li>
+                        <li><a href="#marketing">마케팅</a></li>
+                    </ul>
+                    <!--강의목록-->
+                    <div class="slider_list">
+                        <!--전체-->
+                        <div class="slider" id="all">
+                            <div class="swiper-wrapper">
+                                <!--Set-->
+                                <ul class="swiper-slide">
+                                    <li class="thumb">
+                                        <i class="like">&nbsp;</i>
+                                        <a href="#" style="background-image:url(images/sample/main_edu_thumb_small.png)"></a>
+                                    </li>
+                                    <li class="info">
+                                        <span class="state end">종료</span>
+                                        <p>매장운영/고객서비스</p>
+                                    </li>
+                                    <li class="tit">
+                                        <a href="#">장사 꾸준히 잘 되는법을 알려드립니다.</a>
+                                    </li>
+                                    <li class="date">2022.09.15 (목) ~ 09.20(화)</li>
+                                    <li class="tags">
+                                        <a href="#">#식재료</a>
+                                        <a href="#">#요리</a>
+                                        <a href="#">#비건</a>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                                <!--Set-->
+                                <ul class="swiper-slide">
+                                    <li class="thumb">
+                                        <i class="like">&nbsp;</i>
+                                        <a href="#" style="background-image:url(images/sample/main_edu_thumb_small.png)"></a>
+                                    </li>
+                                    <li class="info">
+                                        <span class="state plan">D-5</span>
+                                        <p>매장운영/고객서비스</p>
+                                    </li>
+                                    <li class="tit">
+                                        <a href="#">장사 꾸준히 잘 되는법을 알려드립니다.</a>
+                                    </li>
+                                    <li class="date">2022.09.15 (목) ~ 09.20(화)</li>
+                                    <li class="tags">
+                                        <a href="#">#식재료</a>
+                                        <a href="#">#요리</a>
+                                        <a href="#">#비건</a>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                                <!--Set-->
+                                <ul class="swiper-slide">
+                                    <li class="thumb">
+                                        <i class="like">&nbsp;</i>
+                                        <a href="#" style="background-image:url(images/sample/main_edu_thumb_small.png)"></a>
+                                    </li>
+                                    <li class="info">
+                                        <span class="state plan">D-5</span>
+                                        <p>매장운영/고객서비스</p>
+                                    </li>
+                                    <li class="tit">
+                                        <a href="#">장사 꾸준히 잘 되는법을 알려드립니다.</a>
+                                    </li>
+                                    <li class="date">2022.09.15 (목) ~ 09.20(화)</li>
+                                    <li class="tags">
+                                        <a href="#">#식재료</a>
+                                        <a href="#">#요리</a>
+                                        <a href="#">#비건</a>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                                <!--Set-->
+                                <ul class="swiper-slide">
+                                    <li class="thumb">
+                                        <i class="like">&nbsp;</i>
+                                        <a href="#" style="background-image:url(images/sample/main_edu_thumb_small.png)"></a>
+                                    </li>
+                                    <li class="info">
+                                        <span class="state plan">D-5</span>
+                                        <p>매장운영/고객서비스</p>
+                                    </li>
+                                    <li class="tit">
+                                        <a href="#">장사 꾸준히 잘 되는법을 알려드립니다.</a>
+                                    </li>
+                                    <li class="date">2022.09.15 (목) ~ 09.20(화)</li>
+                                    <li class="tags">
+                                        <a href="#">#식재료</a>
+                                        <a href="#">#요리</a>
+                                        <a href="#">#비건</a>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                            </div>
+                            <div class="ctrl">
+                                <div class="progress"><span></span></div>
+                                <div class="page">
+                                    <a href="#" class="ban_btn prev">이전</a>
+                                    <div class="num"></div>
+                                    <a href="#" class="ban_btn next">다음</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!--//전체-->
+                        <!--카테고리별-->
+                        <div class="slider" id="marketing">
+                            <div class="swiper-wrapper">
+                                <!--Set-->
+                                <ul class="swiper-slide">
+                                    <li class="thumb">
+                                        <i class="like">&nbsp;</i>
+                                        <a href="#" style="background-image:url(images/sample/main_edu_thumb_small.png)"></a>
+                                    </li>
+                                    <li class="info">
+                                        <span class="state end">종료</span>
+                                        <p>매장운영/고객서비스</p>
+                                    </li>
+                                    <li class="tit">
+                                        <a href="#">장사 꾸준히 잘 되는법을 알려드립니다.</a>
+                                    </li>
+                                    <li class="date">2022.09.15 (목) ~ 09.20(화)</li>
+                                    <li class="tags">
+                                        <a href="#">#식재료</a>
+                                        <a href="#">#요리</a>
+                                        <a href="#">#비건</a>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                                <!--Set-->
+                                <ul class="swiper-slide">
+                                    <li class="thumb">
+                                        <i class="like">&nbsp;</i>
+                                        <a href="#" style="background-image:url(images/sample/main_edu_thumb_small.png)"></a>
+                                    </li>
+                                    <li class="info">
+                                        <span class="state end">종료</span>
+                                        <p>매장운영/고객서비스</p>
+                                    </li>
+                                    <li class="tit">
+                                        <a href="#">장사 꾸준히 잘 되는법을 알려드립니다.</a>
+                                    </li>
+                                    <li class="date">2022.09.15 (목) ~ 09.20(화)</li>
+                                    <li class="tags">
+                                        <a href="#">#식재료</a>
+                                        <a href="#">#요리</a>
+                                        <a href="#">#비건</a>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                            </div>
+                            <div class="ctrl">
+                                <div class="progress"><span></span></div>
+                                <div class="page">
+                                    <a href="#" class="ban_btn prev">이전</a>
+                                    <div class="num"></div>
+                                    <a href="#" class="ban_btn next">다음</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!--//카테고리별-->
+                    </div>
+                    <!--//강의목록-->
+                    <a href="#" class="more_btn">더보기</a>
+                </article>
+                <!--//추천강의-->
+                <!--중간배너-->
+                <article class="mid_banner">
+                    <a href="#">
+                        <img src="images/sample/main_mid_banner.png" class="pc"/>
+                        <img src="images/sample/main_mid_banner_mo.png" class="mo"/>
+                    </a>
+                </article>
+                <!--//중간배너-->
+                <!--노하우-->
+                <article class="knowhow_edu slider_area">
+                    <h5 class="comm_tit"><a href="#">만렙 사장님 노하우</a></h5>
+                    <div class="slider_list">
+                        <div class="slider">
+                            <div class="swiper-wrapper">
+                                <!--Set-->
+                                <ul class="swiper-slide">
+                                    <li class="thumb">
+                                        <i class="like">&nbsp;</i>
+                                        <a href="#" style="background-image:url(images/sample/main_edu_thumb_big.png)"></a>
+                                    </li>
+                                    <li class="info">
+                                        <span class="badge"><img src="images/main/badge_vogue.svg"/></span>
+                                        <div class="text">
+                                            <a href="#">
+                                                <h5><img src="images/main/badge_vogue.svg" /><span>김만렙사장님</span></h5>
+                                                <h4>초심을 됮찾고 싶어요.</h4>
+                                            </a>
+                                            <div class="tags">
+                                                <a href="#">#식재료</a>
+                                                <a href="#">#요리</a>
+                                                <a href="#">#비건</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                                <!--Set-->
+                                <ul class="swiper-slide">
+                                    <li class="thumb">
+                                        <i class="like">&nbsp;</i>
+                                        <a href="#" style="background-image:url(images/sample/main_edu_thumb_big.png)"></a>
+                                    </li>
+                                    <li class="info">
+                                        <span class="badge"><img src="images/main/badge_vogue.svg" /></span>
+                                        <div class="text">
+                                            <a href="#">
+                                                <h5><img src="images/main/badge_vogue.svg" /><span>김만렙사장님</span></h5>
+                                                <h4>초심을 됮찾고 싶어요.</h4>
+                                            </a>
+                                            <div class="tags">
+                                                <a href="#">#식재료</a>
+                                                <a href="#">#요리</a>
+                                                <a href="#">#비건</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                                <!--Set-->
+                                <ul class="swiper-slide">
+                                    <li class="thumb">
+                                        <i class="like">&nbsp;</i>
+                                        <a href="#" style="background-image:url(images/sample/main_edu_thumb_big.png)"></a>
+                                    </li>
+                                    <li class="info">
+                                        <div class="text">
+                                            <a href="#">
+                                                <h5><span>김만렙사장님</span></h5>
+                                                <h4>초심을 됮찾고 싶어요.</h4>
+                                            </a>
+                                            <div class="tags">
+                                                <a href="#">#식재료</a>
+                                                <a href="#">#요리</a>
+                                                <a href="#">#비건</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                                <!--Set-->
+                                <ul class="swiper-slide">
+                                    <li class="thumb">
+                                        <i class="like">&nbsp;</i>
+                                        <a href="#" style="background-image:url(images/sample/main_edu_thumb_big.png)"></a>
+                                    </li>
+                                    <li class="info">
+                                        <div class="text">
+                                            <a href="#">
+                                                <h5><span>김만렙사장님</span></h5>
+                                                <h4>초심을 됮찾고 싶어요.</h4>
+                                            </a>
+                                            <div class="tags">
+                                                <a href="#">#식재료</a>
+                                                <a href="#">#요리</a>
+                                                <a href="#">#비건</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                            </div>
+                            <div class="ctrl">
+                                <div class="progress"><span></span></div>
+                                <div class="page">
+                                    <a href="#" class="ban_btn prev">이전</a>
+                                    <div class="num"></div>
+                                    <a href="#" class="ban_btn next">다음</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="more_btn">더보기</a>
+                </article>
+                <!--//노하우-->
+                <!--신청 가능한 지원사업-->
+                <article class="appl_biz">
+                    <div class="biz_tit">
+                        <a href="#">신청 가능한 지원 사업</a>
+                        <div class="btns">
+                            <a href="#" class="ban_btn prev">이전</a>
+                            <a href="#" class="ban_btn next">다음</a>
+                        </div>
+                    </div>
+                    <div class="slider_list">
+                        <div class="slider">
+                            <div class="swiper-wrapper">
+                                <!--Set-->
+                                <ul class="swiper-slide" style="background-color: #fbf9fe;">
+                                    <li class="badge"><img src="images/main/badge_recomm.svg"/></li>
+                                    <li class="cate">사장님 지원</li>
+                                    <li class="tit"><a href="#">사장님 자녀 장학금 지원 해외 사장님 자녀 장학금 지원 해외</a></li>
+                                    <li class="date">2022.09.23(금)</li>
+                                    <li class="info">
+                                        <div class="tags">
+                                            <a href="#">#식재료</a>
+                                            <a href="#">#요리</a>
+                                            <a href="#">#비건</a>
+                                        </div>
+                                        <i class="like">&nbsp;</i>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                                <!--Set-->
+                                <ul class="swiper-slide" style="background-color: #fbf9fe;">
+                                    <li class="badge"><img src="images/main/badge_recomm.svg" /></li>
+                                    <li class="cate">사장님 지원</li>
+                                    <li class="tit"><a href="#">사장님 자녀 장학금 지원 해외 사장님 자녀 장학금 지원 해외</a></li>
+                                    <li class="date">2022.09.23(금)</li>
+                                    <li class="info">
+                                        <div class="tags">
+                                            <a href="#">#식재료</a>
+                                            <a href="#">#요리</a>
+                                            <a href="#">#비건</a>
+                                        </div>
+                                        <i class="like">&nbsp;</i>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                                <!--Set-->
+                                <ul class="swiper-slide" style="background-color: #fbf9fe;">
+                                    <li class="badge"><img src="images/main/badge_recomm.svg" /></li>
+                                    <li class="cate">사장님 지원</li>
+                                    <li class="tit"><a href="#">사장님 자녀 장학금 지원 해외 사장님 자녀 장학금 지원 해외</a></li>
+                                    <li class="date">2022.09.23(금)</li>
+                                    <li class="info">
+                                        <div class="tags">
+                                            <a href="#">#식재료</a>
+                                            <a href="#">#요리</a>
+                                            <a href="#">#비건</a>
+                                        </div>
+                                        <i class="like">&nbsp;</i>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                                <!--Set-->
+                                <ul class="swiper-slide" style="background-color: #fbf9fe;">
+                                    <li class="badge"><img src="images/main/badge_recomm.svg" /></li>
+                                    <li class="cate">사장님 지원</li>
+                                    <li class="tit"><a href="#">사장님 자녀 장학금 지원 해외 사장님 자녀 장학금 지원 해외</a></li>
+                                    <li class="date">2022.09.23(금)</li>
+                                    <li class="info">
+                                        <div class="tags">
+                                            <a href="#">#식재료</a>
+                                            <a href="#">#요리</a>
+                                            <a href="#">#비건</a>
+                                        </div>
+                                        <i class="like">&nbsp;</i>
+                                    </li>
+                                </ul>
+                                <!--//Set-->
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="more_btn">더보기</a>
+                </article>
+                <!--//신청 가능한 지원사업-->
+                <!--진행중인 인기 이벤트-->
+                <article class="event">
+                    <div class="ev_tit">
+                        <a href="#">진행중인 인기 이벤트</a>
+                        <div class="ctrl">
+                            <div class="num"></div>
+                            <div class="btns">
+                                <a href="#" class="ban_btn prev">이전</a>
+                                <a href="#" class="ban_btn next">다음</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slider">
+                        <div class="swiper-wrapper">
+                            <!--Set-->
+                            <a href="#" class="swiper-slide">
+                                <div class="ban_tit">
+                                    <h6>외식업 사장님을 위한 열린 장사경험 공간</h6>
+                                    <h5>만사소 아카데미<br/> 경기센터 오픈</h5>
+                                </div>
+                                <div class="ban_img">
+                                    <img src="images/sample/main_event_thumb.png"/>
+                                </div>
+                            </a>
+                            <!--//Set-->
+                            <!--Set-->
+                            <a href="#" class="swiper-slide">
+                                <div class="ban_tit">
+                                    <h6>온라인 교육 오픈 이벤트</h6>
+                                    <h5>첫 후기를<br />기다려요</h5>
+                                </div>
+                                <div class="ban_img">
+                                    <img src="images/sample/main_event_thumb2.png" />
+                                </div>
+                            </a>
+                            <!--//Set-->
+                            <!--Set-->
+                            <a href="#" class="swiper-slide">
+                                <div class="ban_tit">
+                                    <h6>외식업 사장님을 위한 열린 장사경험 공간</h6>
+                                    <h5>첫 후기를<br/>기다려요</h5>
+                                </div>
+                                <div class="ban_img">
+                                    <img src="images/sample/main_event_thumb.png" />
+                                </div>
+                            </a>
+                            <!--//Set-->
+                        </div>
+                    </div>
+                </article>
+                <!--//진행중인 인기 이벤트-->
+                <!-- 공지사항/고객센터 -->
+                <article class="noti_service">
+                    <div class="notice">
+                        <h2>공지사항 <a href="#">더보기</a></h2>
+                        <table>
+                            <colgroup>
+                                <col width="5%">
+                                <col width="10%">
+                                <col width="50%">
+                                <col width="20%">
+                            </colgroup>
+                            <tr class="new">
+                                <td class="icon">N</td>
+                                <td class="tag"><span>공지</span></td>
+                                <td class="tit"><a href="#">바로 결재 시스템 점검, 9월 21일(수) 오전 5시 ~ 7시</a></td>
+                                <td class="date">2022.08.23</td>
+                            </tr>
+                            <tr>
+                                <td class="icon">&nbsp;</td>
+                                <td class="tag"><span>공지</span></td>
+                                <td class="tit"><a href="#">바로 결재 시스템 점검, 9월 21일(수) 오전 5시 ~ 7시 바로 결재 시스템 점검, 9월 21일(수) 오전 5시 ~ 7시</a></td>
+                                <td class="date">2022.08.23</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="service">
+                        <h2>고객센터</h2>
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <i><img src="images/main/service01.svg" alt=""></i>
+                                    <i>FAQ</i>
+                                    <span>자주묻는 질문과<br> 답을 쉽게 확인하세요.</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i><img src="images/main/service02.svg" alt=""></i>
+                                    <i>제휴문의</i>
+                                    <span>사장님들의 많은<br/>제휴를 기다립니다.</span>
+                                </a>
+                            </li>
+                        </ul>
+                
+                    </div>
+                </article>
+                <!-- //공지사항/고객센터 -->
+                <!--중간배너-->
+                <article class="mid_banner">
+                    <a href="#">
+                        <img src="images/sample/main_mid_banner.png" class="pc" />
+                        <img src="images/sample/main_mid_banner_mo.png" class="mo" />
+                    </a>
+                </article>
+                <!--//중간배너-->
+            </section>
+        </div>
+        <footer>
+            <section class="f_link">
+                <article>
+                    <ul>
+                        <li><a href="#">SK플래닛 소개</a></li>
+                        <li><a href="#">만사소 이용약관</a></li>
+                        <li><a href="#" class="point">개인정보처리방침</a></li>
+                    </ul>
+                </article>
+            </section>
+            <section class="f_info">
+                <article>
+                    <div class="adr">
+                        <ul>
+                            <li><a href="#"><img src="images/common/logo_gray.svg"/></a></li>
+                            <li><a href="#"><img src="images/common/logo_planet_gray.svg"/></a></li>
+                        </ul>
+                        <address>
+                            <ul>
+                                <li>(주)만렙사장님양성소 <span class="ceo">대표:이한상</span></li>
+                                <li>1387 경기도 성남시 분당구 판교로 264(삼평동) <br/> The Planet SK플래닛</li>
+                                <li class="copy">Copyright © 2022 SK Planet. ALL Right Reserved.</li>
+                            </ul>
+                        </address>
+                    </div>
+                    <div class="site">
+                        <div class="fam">
+                            <a href="#" class="first">FAMILY SITE <img src="images/common/icon_familysite_arrow.svg"/></a>
+                            <div class="list_wrap">
+                                <div>
+                                    <a href="#">Family site 1</a>
+                                    <a href="#">Family site 2</a>
+                                    <a href="#">Family site 3</a>
+                                </div>
+                            </div>
+                        </div>
+                        <ul class="sns">
+                            <li><a href="#" class="kakao" target="_blank">카카오톡</a></li>
+                            <li><a href="#" class="insta" target="_blank">인스타그램</a></li>
+                            <li><a href="#" class="youtube" target="_blank">유투브</a></li>
+                        </ul>
+                    </div>
+                </article>
+            </section>
+        </footer>
+    </div>
+</body>
+</html>

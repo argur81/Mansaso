@@ -1,0 +1,1404 @@
+#container{
+    &.main {
+        .top_banner {
+            display: flex;
+            margin: 0 auto;
+            @include justify-content(space-between);
+            @include mobile {
+                flex-direction: column;
+            }
+            .main_ban {
+                width: 806px;
+                height: 357px;
+                border: 1px solid #e5e5e5;
+                border-radius: 10px;
+                position: relative;
+                overflow: hidden;
+                @include mobile {
+                    width: 100%;
+                    height: 73rem;
+                    border-radius: 1rem;
+                }
+                .slider {
+                    overflow: hidden;
+                    .swiper-wrapper {
+                        .swiper-slide {
+                            height: 355px;
+                            background-position: center center;
+                            background-repeat: no-repeat;
+                            background-size: cover;
+                            @include mobile {
+                                height: calc(73rem - 2px);
+                            }
+                            a {
+                                width: 100%;
+                                height: 100%;
+                                display: flex;
+                                flex-direction: column;
+                                padding: 75px 55px 0 55px;
+                                @include mobile {
+                                    padding: 5.2rem 5rem 0 5rem;
+                                }
+                                .text {
+                                    font-size: 35px;
+                                    font-weight: 400;
+                                    @include mobile {
+                                        font-size: 5.2rem;
+                                        line-height: 6.2rem;
+                                    }
+                                    &.point {
+                                        font-weight: 700;
+                                        margin: 16px 0 25px 0;
+                                        @include mobile {
+                                            margin: 1.6rem 0 2.5rem 0;
+                                        }
+                                    }
+                                }
+                                .text_sub {
+                                    font-size: 16px;
+                                    font-weight: 400;
+                                    @include mobile {
+                                        font-size: 3.2rem;
+                                        line-height: 4.4rem;
+                                    }
+                                }
+                            }
+                            > img {
+                                width: 0;
+                                height: 0;
+                                opacity: 0;
+                                position: absolute;
+                                left: 0;
+                                top: 0;
+                            }
+                        }
+                    }
+                    .ctrl {
+                        width: 100%;
+                        position: absolute;
+                        left: 0;
+                        bottom: 45px;
+                        padding: 0 50px;
+                        @include flex-center;
+                        z-index: 2;
+                        @include mobile {
+                            padding: 0 2.5rem;
+                            bottom: 3rem;
+                        }
+                        .page {
+                            display: flex;
+                            align-items: flex-end;
+                            .num {
+                                width: 70px;
+                                font-size: 20px;
+                                font-weight: 700;
+                                @include flex-between-center;
+                                @include mobile {
+                                    font-size: 4rem;
+                                    line-height: 6rem;
+                                    width: auto;
+                                    .current {
+                                        margin-right: 2rem;
+                                    }
+                                    .total {
+                                        margin-left: 2rem;
+                                    }
+                                }
+                                .total {
+                                    color: #666;
+                                }
+                                .mark {
+                                    width: 1px;
+                                    height: 14px;
+                                    background-color: #616161;
+                                    @include mobile {
+                                        height: 2.8rem;
+                                    }
+                                }
+                            }
+                            .progress {
+                                width: 155px;
+                                height: 2px;
+                                margin: 0 10px 2px 10px;
+                                background-color: #d8d8d8;
+                                position: relative;
+                                overflow: hidden;
+                                @include mobile {
+                                    display: none;
+                                }
+                                > span {
+                                    height: 2px;
+                                    background-color: #222;
+                                    position: absolute;
+                                    left: 0;
+                                    top: 0;
+                                    transition: all .3s;
+                                    max-width: 100%;
+                                }
+                            }
+                        }
+                        .btn {
+                            @include mobile {
+                                margin-left: 2rem;
+                                display: flex;
+                                a {
+                                    width: 1.4rem;
+                                    img {
+                                        width: 100%;
+                                    }
+                                }
+                            }
+                            .prev {
+                                margin-right: 7px;
+                                @include mobile {
+                                    margin-right: 1rem;
+                                }
+                            }
+                            .next {
+                                margin-left: 7px;
+                                @include mobile {
+                                    margin-left: 1rem;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            .info_ban {
+                width: 375px;
+                @include flex-between;
+                flex-direction: column;
+                @include mobile {
+                    width: 100%;
+                    margin-top: 4rem;
+                }
+                > a {
+                    display: flex;
+                    flex-direction: column;
+                    width: 100%;
+                    height: 170px;
+                    padding-left: 30px;
+                    padding-right: 40px;
+                    border-radius: 10px;
+                    @include mobile {
+                        height: auto;
+                        justify-content: center;
+                        padding: 3.6rem 1rem 4rem 4.4rem;
+                        border-radius: 1rem;
+                    }
+                    i {
+                        margin-top: 24px;
+                        @include mobile {
+                            margin-top: 0;
+                            display: none;
+                        }
+                        span {
+                            line-height: 38px;
+                            display: inline-block;
+                            background-color: #fff;
+                            padding: 0 15px;
+                            border-radius: 38px;
+                            font-size: 18px;
+                            min-width: 112px;
+                        }
+                    }
+                    div {
+                        @include flex-between-center;
+                        @include mobile {
+                            width: 100%;
+                            flex-direction: row-reverse;
+                            justify-content: flex-end;
+                        }
+                        p {
+                            font-size: 16px;
+                            line-height: 1.6;
+                            @include mobile {
+                                padding-left: 4.4rem;
+                                font-size: 3.2rem;
+                                line-height: 5rem;
+                            }
+                            span {
+                                display: none;
+                                @include mobile {
+                                    display: block;
+                                    font-weight: 700;
+                                }
+                            }
+                        }
+                        @include mobile {
+                            .img {
+                                width: 10rem;
+                                img {
+                                    width: 100%;
+                                }
+                            }
+                        }
+                    }
+                    &:first-child {
+                        background-color: #fef9ee;
+                        @include mobile{
+                            margin-bottom: 4rem;
+                            div {
+                                p {
+                                    color: #5a4322;
+                                    span {
+                                        color: #fb7500;
+                                    }
+                                }
+                            }
+                        }
+                        i {
+                            color: #fe7600;
+                        }
+                    }
+                    &:last-child {
+                        background-color: #ecf2ff;
+                        @include mobile {
+                            div {
+                                p {
+                                    color: #1480c8;
+                                    span {
+                                        color: #184c6e;
+                                    }
+                                }
+                            }
+                        }
+                        i {
+                            color: #5183ef;
+                        }
+                    }
+                }
+            }
+        }
+        .direct_menu {
+            margin: 97px auto;
+            @include flex-between-center;
+            @include mobile {
+                margin: 10rem auto 4rem auto;
+            }
+            h5 {
+                font-size: 28px;
+                line-height: 1.4;
+                span {
+                    color: #767676;
+                    display: block;
+                    font-weight: 400;
+                    font-size: 16px;
+                    margin-top: 10px;
+                }
+                @include mobile {
+                    display: none;
+                }
+            }
+            .btns {
+                width: calc(100% - 260px);
+                padding-left: 90px;
+                @include flex-between;
+                align-items: flex-end;
+                @include mobile {
+                    width: 100%;
+                    padding-left: 0;
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr)
+                }
+                a {
+                    @include flex-center;
+                    flex-direction: column;
+                    font-size: 24px;
+                    img{
+                        height:58px;
+                    }
+                    @include mobile {
+                        font-size: 3.6rem;
+                        margin-bottom: 6rem;
+                        i {
+                            width: 100%;
+                            text-align: center;
+                            img {
+                                height:auto;
+                                width: 50%;
+                            }
+                        }
+                    }
+                    span {
+                        margin-top: 20px;
+                        @include mobile {
+                            margin-top: 0.4rem;
+                            line-height: 5.4rem;
+                        }
+                    }
+                }
+            }
+        }
+        .slider_area {
+            .slider {
+                .like {
+                    width: 40px;
+                    height: 40px;
+                    position: absolute;
+                    border-radius: 100%;
+                    right: 15px;
+                    bottom: 15px;
+                    background-color: rgba(16, 16, 16, 0.7);
+                    background-image: url(../images/main/like_icon_off.svg);
+                    background-repeat: no-repeat;
+                    background-position: center center;
+                    cursor: pointer;
+                    @include mobile {
+                        width: 6rem;
+                        height: 6rem;
+                        right: 1rem;
+                        bottom: 1rem;
+                        background-size: 3rem;
+                    }
+                    &.check {
+                        background-image: url(../images/main/like_icon_on.svg);
+                    }
+                }
+            }
+            .tags {
+                a {
+                    padding: 0 8px;
+                    margin-right: 5px;
+                    background: #f5f5f5;
+                    border-radius: 3px;
+                    color: #7c7c7c;
+                    font-size: 14px;
+                    line-height: 24px;
+                    display: inline-block;
+                    @include mobile {
+                        padding: 0 1.5rem;
+                        line-height: 4rem;
+                        border-radius: 0.6rem;
+                        font-size: 1.8rem;
+                        margin-right: 1rem;
+                    }
+                }
+            }
+            .ctrl {
+                width: 100%;
+                @include flex-between-center;
+                margin-top: 30px;
+                @include mobile {
+                    display: none;
+                }
+                .progress {
+                    width: calc(100% - 140px);
+                    height: 4px;
+                    background-color: #f2f2f2;
+                    position: relative;
+                    span {
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                        height: 4px;
+                        background-color: #16171d;
+                        transition: all .5s;
+                        max-width: 100%;
+                    }
+                }
+                .page {
+                    @include flex-between-center;
+                    width: 105px;
+                    .ban_btn {
+                        display: inline-block;
+                        width: 13px;
+                        height: 26px;
+                        background-repeat: no-repeat;
+                        background-position: center center;
+                        text-indent: -9999px;
+                        &.prev {
+                            background-image: url(../images/main/edu_arrow_prev_on.png);
+                            &.swiper-button-disabled {
+                                background-image: url(../images/main/edu_arrow_prev_off.png);
+                            }
+                        }
+                        &.next {
+                            background-image: url(../images/main/edu_arrow_next_on.png);
+                            &.swiper-button-disabled {
+                                background-image: url(../images/main/edu_arrow_next_off.png);
+                            }
+                        }
+                    }
+                    .num {
+                        width: auto;
+                        font-size: 24px;
+                        color: #6a6d7f;
+                        letter-spacing: -2px;
+                        .swiper-pagination-current {
+                            color: #ff5600;
+                        }
+                    }
+                }
+            }
+            > a{
+                &.more_btn {
+                    display: none;
+                    @include mobile {
+                        display: flex;
+                        width: 100%;
+                        margin-top: 4rem;
+                        align-items: center;
+                        justify-content: center;
+                        height: 11.6rem;
+                        font-size: 3.6rem;
+                        border-radius: 1rem;
+                        color: #ff6625;
+                        border: 1px solid #dcdcdc;
+                    }
+                }
+            }
+        }
+        .recommend_edu {
+            margin-bottom: 90px;
+            @include mobile {
+                margin-bottom: 10rem;
+            }
+            .tab_menu {
+                margin: 20px 0 12px 0;
+                display: inline-block;
+                @include mobile {
+                    margin: 4rem 0 3rem 0;
+                    width: 100%;
+                    overflow-x: scroll;
+                    padding-bottom: 1rem;
+                    white-space: nowrap;
+                }
+                li {
+                    margin-right: 5px;
+                    margin-bottom: 8px;
+                    display: inline-block;
+                    @include mobile {
+                        margin-bottom: 0;
+                        margin-right: 2rem;
+                    }
+                    a {
+                        display: block;
+                        padding: 8px 15px;
+                        border: 1px solid #dedede;
+                        border-radius: 32px;
+                        color: #666;
+                        font-size: 14px;
+                        @include mobile {
+                            margin-bottom: 0;
+                            padding: 0 3rem;
+                            border-radius: 5.5rem;
+                            line-height: 5.5rem;
+                            font-size: 2.6rem;
+                        }
+                        &.on {
+                            color: #fe7600;
+                            font-weight: 700;
+                            border-color: #fe7600;
+                        }
+                    }
+                }
+            }
+            .slider_list {
+                overflow: hidden;
+                .slider {
+                    .thumb {
+                        height: 253px;
+                        border-radius: 10px;
+                        overflow: hidden;
+                        position: relative;
+                        @include mobile {
+                            height: 39.2rem;
+                            border-radius: 0.8rem;
+                        }
+                        a {
+                            display: block;
+                            height: 253px;
+                            background-size: cover;
+                            background-position: center center;
+                            background-repeat: no-repeat;
+                            @include mobile {
+                                height: 39.2rem;
+                            }
+                        }
+                    }
+                    .info {
+                        font-size: 16px;
+                        color: #4c4c4c;
+                        margin-top: 30px;
+                        display: flex;
+                        align-items: center;
+                        @include mobile {
+                            margin-top: 4rem;
+                            font-size: 2.4rem;
+                            line-height: 3.6rem;
+                        }
+                        p {
+                            width: calc(100% - 55px);
+                            padding-left: 10px;
+                            white-space: nowrap;
+                            text-overflow: ellipsis;
+                            overflow: hidden;
+                            @include mobile {
+                                width: calc(100% - 8.5rem);
+                            }
+                        }
+                        .state {
+                            color: #fff;
+                            display: inline-block;
+                            padding: 0 10px;
+                            border-radius: 3px;
+                            line-height: 23px;
+                            font-size: 14px;
+                            width: 55px;
+                            text-align: center;
+                            @include mobile {
+                                padding: 0 1.4rem;
+                                border-radius: 0.6rem;
+                                font-size: 2.4rem;
+                                line-height: 4.8rem;
+                                width: 8.5rem;
+                            }
+                            &.end {
+                                background-color: #333;
+                            }
+                            &.plan {
+                                background-color: #ff4d14;
+                            }
+                        }
+                    }
+                    .tit {
+                        margin: 15px 0;
+                        @include mobile {
+                            margin: 1.4rem 0 0.5rem 0;
+                        }
+                        a {
+                            display: block;
+                            font-size: 18px;
+                            font-weight: 700;
+                            white-space: nowrap;
+                            text-overflow: ellipsis;
+                            overflow: hidden;
+                            @include mobile {
+                                font-size: 2.4rem;
+                                line-height: 4rem;
+                            }
+                        }
+                    }
+                    .date {
+                        font-size: 16px;
+                        color: #4c4c4c;
+                        line-height: 1;
+                        margin-bottom: 15px;
+                        @include mobile {
+                            margin-bottom: 1.8rem;
+                            font-size: 2.4rem;
+                            line-height: 4rem;
+                        }
+                    }
+                    display: none;
+                    &:first-child {
+                        display: block;
+                    }
+                }
+            }
+        }
+        .mid_banner {
+            margin-bottom: 100px;
+            @include mobile {
+                margin-bottom: 10rem;
+            }
+            img {
+                width: 100%;
+                &.mo {
+                    display: none;
+                    @include mobile {
+                        display: block;
+                    }
+                }
+                @include mobile {
+                    &.pc {
+                        display: none;
+                    }
+                }
+            }
+        }
+        .knowhow_edu {
+            margin-bottom: 70px;
+            @include mobile {
+                margin-bottom: 10rem;
+            }
+            .slider {
+                margin-top: 25px;
+                overflow: hidden;
+                @include mobile {
+                    margin-top: 4rem;
+                }
+                .swiper-wrapper {
+                    height: 435px;
+                    @include mobile {
+                        height: auto;
+                        display: inline-block;
+                        width: 100%;
+                    }
+                }
+                .swiper-slide {
+                    .thumb {
+                        height: 285px;
+                        border-radius: 4px;
+                        overflow: hidden;
+                        position: relative;
+                        transition: all .3s;
+                        @include mobile {
+                            height: 26.9rem;
+                            border-radius: 2rem;
+                        }
+                        a {
+                            display: block;
+                            height: 285px;
+                            background-size: cover;
+                            background-position: center top;
+                            background-repeat: no-repeat;
+                            transition: all .3s;
+                            @include mobile {
+                                height: 26.9rem;
+                            }
+                        }
+                    }
+                    .info {
+                        display: flex;
+                        margin-top: 20px;
+                        width: 100%;
+                        @include mobile {
+                            margin-top: 4rem;
+                        }
+                        .badge {
+                            margin-right: 15px;
+                            img {
+                                width: 32px;
+                            }
+                            + .text {
+                                width: calc(100% - 50px);
+                                @include mobile {
+                                    width: 100%;
+                                }
+                            }
+                            @include mobile {
+                                display: none;
+                            }
+                        }
+                        .text {
+                            display: block;
+                            width: 100%;
+                            > a {
+                                display: block;
+                                width: 100%;
+                                h5 {
+                                    max-width: 100%;
+                                    font-size: 16px;
+                                    color: #4c4c4c;
+                                    font-weight: 400;
+                                    @include mobile {
+                                        display: flex;
+                                        align-items: center;
+                                        height: 5rem;
+                                        font-size: 2.8rem;
+                                        line-height: 4rem;
+                                        width: 100%;
+                                    }
+                                    span {
+                                        white-space: nowrap;
+                                        text-overflow: ellipsis;
+                                        overflow: hidden;
+                                        width: 100%;
+                                        display: inline-block;
+                                        @include mobile {
+                                            width: calc(100% - 5.7rem);
+                                        }
+                                    }
+                                    img {
+                                        display: none;
+                                        @include mobile {
+                                            display: block;
+                                            width: 4rem;
+                                            margin-right: 1.7rem;
+                                        }
+                                    }
+                                }
+                                h4 {
+                                    max-width: 100%;
+                                    font-size: 18px;
+                                    white-space: nowrap;
+                                    text-overflow: ellipsis;
+                                    overflow: hidden;
+                                    margin: 15px 0;
+                                    @include mobile {
+                                        font-size: 2.8rem;
+                                        line-height: 4rem;
+                                        margin: 2rem 0;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    &.swiper-slide-active {
+                        position: relative;
+                        @include mobile {
+                            width: 100% !important;
+                            margin-bottom: 4rem !important;
+                        }
+                        .thumb {
+                            height: 435px;
+                            position: relative;
+                            z-index: 8;
+                            @include mobile {
+                                height: 50.7rem;
+                            }
+                            a {
+                                height: 435px;
+                                @include mobile {
+                                    height: 50.7rem;
+                                }
+                            }
+                        }
+                        .info {
+                            margin-top: 0;
+                            .badge {
+                                position: absolute;
+                                left: 30px;
+                                top: 0;
+                                z-index: 9;
+                                display: block;
+                                @include mobile {
+                                    left: 4.6rem;
+                                }
+                                img {
+                                    width: auto;
+                                    height:62px;
+                                    @include mobile {
+                                        width: 8.4rem;
+                                        height:auto;
+                                    }
+                                }
+                                +.text {
+                                    width: 100%;
+                                }
+                            }
+                            .text {
+                                position: absolute;
+                                left: 0;
+                                bottom: 35px;
+                                z-index: 9;
+                                padding: 0 30px;
+                                @include mobile {
+                                    bottom: 6rem;
+                                    padding: 0 4.6rem;
+                                }
+                                a {
+                                    h5 {
+                                        color: #fff;
+                                        font-size: 24px;
+                                        @include mobile {
+                                            font-size: 4.4rem;
+                                            line-height: 1;
+                                            img {
+                                                display: none !important;
+                                            }
+                                        }
+                                    }
+                                    h4 {
+                                        font-size: 28px;
+                                        color: #fff;
+                                        @include mobile {
+                                            font-size: 5.4rem;
+                                            line-height: 1;
+                                        }
+                                    }
+                                }
+                                .tags {
+                                    @include mobile {
+                                        margin-top: 3.2rem;
+                                    }
+                                    a {
+                                        padding: 0;
+                                        background: none;
+                                        border-radius: 0;
+                                        color: #fff;
+                                        font-size: 18px;
+                                        @include mobile {
+                                            font-size: 4rem;
+                                            line-height: 3.8rem;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    @include mobile {
+                        margin: 0 !important;
+                        &:nth-child(2) {
+                            float: left;
+                        }
+                        &:nth-child(3) {
+                            float: right;
+                        }
+                        &:nth-child(n+4) {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+        .appl_biz {
+            margin-bottom: 90px;
+            @include mobile {
+                margin-bottom: 10rem;
+            }
+            .biz_tit {
+                @include flex-between-center;
+                >a {
+                    font-size: 28px;
+                    font-weight: 700;
+                    margin-bottom: 7px;
+                    display: inline-block;
+                    padding-right: 20px;
+                    background: url(../images/main/tit_arrow.svg) no-repeat right center;
+                    background-size:12px;
+                    @include mobile {
+                        font-size: 4rem;
+                        margin-bottom: 0;
+                        line-height: 6rem;
+                        padding-right: 5rem;
+                        background-size: 2rem;
+                    }
+                }
+                .btns {
+                    width: 74px;
+                    @include flex-between;
+                    @include mobile {
+                        display: none;
+                    }
+                    .ban_btn {
+                        width: 32px;
+                        height: 32px;
+                        text-indent: -99999px;
+                        background-repeat: no-repeat;
+                        background-position: center center;
+                        border-radius: 100%;
+                        border: 1px solid #eee;
+                        &.prev {
+                            background-image: url(../images/main/biz_prev_off.png);
+                            &:hover {
+                                background-image: url(../images/main/biz_prev_on.png);
+                            }
+                        }
+                        &.next {
+                            background-image: url(../images/main/biz_next_off.png);
+                            &:hover {
+                                background-image: url(../images/main/biz_next_on.png);
+                            }
+                        }
+                    }
+                }
+            }
+            .slider {
+                margin-top: 30px;
+                overflow: hidden;
+                @include mobile {
+                    margin-top: 4rem;
+                    .swiper-wrapper {
+                        flex-direction: column;
+                    }
+                }
+                .swiper-slide {
+                    height: 217px;
+                    border-radius: 10px;
+                    padding: 0 20px;
+                    position: relative;
+                    @include mobile {
+                        margin-bottom: 3rem;
+                        height: auto;
+                        border-radius: 0;
+                        padding: 4rem 2.4rem 4rem 4rem;
+                        &:nth-child(n+4) {
+                            display: none;
+                        }
+                    }
+                    .badge {
+                        text-align: right;
+                        img{
+                            height:40px;
+                        }
+                        @include mobile {
+                            position: absolute;
+                            top: 0;
+                            right: 2.4rem;
+                            img {
+                                width: 6.4rem;
+                                height:auto;
+                            }
+                        }
+                    }
+                    .cate {
+                        margin: 10px 0 20px 0;
+                        font-size: 16px;
+                        color: #707070;
+                        @include mobile {
+                            margin: 0;
+                            font-size: 2.8rem;
+                            line-height: 4rem;
+                        }
+                    }
+                    .tit {
+                        a {
+                            width: 100%;
+                            display: block;
+                            white-space: nowrap;
+                            text-overflow: ellipsis;
+                            overflow: hidden;
+                            font-size: 20px;
+                            font-weight: 700;
+                            @include mobile {
+                                width: calc(100% - 7rem);
+                                font-size: 3.2rem;
+                                line-height: 4.8rem;
+                                margin: 1.6rem 0;
+                            }
+                        }
+                    }
+                    .date {
+                        font-size: 16px;
+                        color: #444;
+                        margin: 20px 0 30px 0;
+                        @include mobile {
+                            font-size: 3.2rem;
+                            line-height: 4.8rem;
+                            margin: 0;
+                        }
+                    }
+                    .info {
+                        @include flex-between-center;
+                        .tags {
+                            width: calc(100% - 50px);
+                            a {
+                                padding: 0 8px;
+                                margin-right: 5px;
+                                background: #fff;
+                                border: 1px solid #e8e8e8;
+                                border-radius: 3px;
+                                color: #666;
+                                font-size: 14px;
+                                line-height: 24px;
+                                display: inline-block;
+                                @include mobile {
+                                    padding: 0 1.5rem;
+                                    line-height: 4rem;
+                                    border-radius: 0.6rem;
+                                    font-size: 1.8rem;
+                                    margin-right: 1rem;
+                                }
+                            }
+                        }
+                        .like {
+                            width: 34px;
+                            height: 34px;
+                            border-radius: 100%;
+                            background-color: #fff;
+                            background-image: url(../images/main/like_icon_off_black.svg);
+                            background-repeat: no-repeat;
+                            background-position: center center;
+                            cursor: pointer;
+                            @include mobile {
+                                width: 6.8rem;
+                                height: 6.8rem;
+                                background-size: 3.6rem;
+                            }
+                            &.check {
+                                background-image: url(../images/main/like_icon_on.svg);
+                            }
+                        }
+                    }
+                }
+            }
+            >a {
+                &.more_btn {
+                    display: none;
+                    @include mobile {
+                        display: flex;
+                        width: 100%;
+                        margin-top: 1rem;
+                        align-items: center;
+                        justify-content: center;
+                        height: 11.6rem;
+                        font-size: 3.6rem;
+                        border-radius: 1rem;
+                        color: #ff6625;
+                        border: 1px solid #dcdcdc;
+                    }
+                }
+            }
+        }
+        .event {
+            margin-bottom: 110px;
+            @include mobile {
+                margin-bottom: 10rem
+            }
+            .ev_tit {
+                @include flex-between-center;
+                > a {
+                    font-size: 28px;
+                    font-weight: 700;
+                    margin-bottom: 7px;
+                    display: inline-block;
+                    padding-right: 20px;
+                    background: url(../images/main/tit_arrow.svg) no-repeat right center;
+                    background-size:12px;
+                    @include mobile {
+                        font-size: 4rem;
+                        margin-bottom: 0;
+                        line-height: 6rem;
+                        padding-right: 5rem;
+                        background-size: 2rem;
+                    }
+                }
+                .ctrl {
+                    @include flex-center;
+                    position: relative;
+                    .num {
+                        font-size: 23px;
+                        color: #e3e3e3;
+                        @include flex-center;
+                        @include mobile {
+                            font-size: 3rem;
+                        }
+                        .swiper-pagination-current {
+                            font-size: 28px;
+                            color: #707070;
+                            @include mobile {
+                                font-size: 3.5rem;
+                            }
+                        }
+                    }
+                    .btns {
+                        border: 1px solid #e3e3e3;
+                        display: flex;
+                        width: 69px;
+                        position: relative;
+                        margin-left: 20px;
+                        @include mobile {
+                            margin-left: 2rem;
+                            width: calc(10rem + 2px);
+                        }
+                        &::before {
+                            content: '';
+                            width: 1px;
+                            height: 100%;
+                            position: absolute;
+                            background-color: #e3e3e3;
+                            left: 50%;
+                            transform: translateX(-50%);
+                            top: 0;
+                        }
+                        .ban_btn {
+                            width: 33px;
+                            height: 33px;
+                            text-indent: -99999px;
+                            background-repeat: no-repeat;
+                            background-position: center center;
+                            @include mobile {
+                                width: 5rem;
+                                height: 5rem;
+                            }
+                            &.prev {
+                                background-image: url(../images/main/event_prev_on.png);
+                                &.swiper-button-disabled {
+                                    background-image: url(../images/main/event_prev_off.png);
+                                }
+                            }
+                            &.next {
+                                background-image: url(../images/main/event_next_on.png);
+                                &.swiper-button-disabled {
+                                    background-image: url(../images/main/event_next_off.png);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            .slider {
+                margin-top: 30px;
+                overflow: hidden;
+                @include mobile {
+                    margin-top: 4rem
+                }
+                .swiper-slide {
+                    @include flex-between;
+                    padding: 0 50px;
+                    position: relative;
+                    @include mobile {
+                        padding: 4rem;
+                        border: 1px solid #dcdcdc;
+                        border-radius: 1rem;
+                        align-items: center;
+                    }
+                    .ban_img {
+                        width: 150px;
+                        @include mobile {
+                            width: 15rem;
+                        }
+                        img {
+                            max-width: 100%;
+                            @include mobile {
+                                width: 100%;
+                            }
+                        }
+                    }
+                    .ban_tit {
+                        width: calc(100% - 160px);
+                        @include mobile {
+                            width: calc(100% - 16rem);
+                        }
+                        h6 {
+                            font-size: 18px;
+                            color: #707070;
+                            font-weight: 400;
+                            @include mobile {
+                                font-size: 2.6rem;
+                            }
+                        }
+                        h5 {
+                            font-size: 24px;
+                            line-height: 1.2;
+                            margin-top: 10px;
+                            @include mobile {
+                                font-size: 3.4rem;
+                                margin-top: 1rem;
+                            }
+                        }
+                    }
+                    &.swiper-slide-next {
+                        &::before {
+                            content: '';
+                            width: 1px;
+                            height: 100%;
+                            position: absolute;
+                            left: 0;
+                            top: 0;
+                            background-color: #f0f0f0;
+                            @include mobile {
+                                display: none
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .noti_service {
+            @include flex-between;
+            margin-bottom: 65px;
+            @include mobile {
+                margin-bottom: 10rem;
+                flex-direction: column;
+            }
+            h2 {
+                font-size: 28px;
+                margin-bottom: 15px;
+                @include mobile {
+                    margin-bottom: 2rem;
+                    font-size: 4rem;
+                    @include flex-between-center;
+                }
+                a {
+                    display: none;
+                    @include mobile {
+                        display: block;
+                        font-size: 3.2rem;
+                        color: #a5a5a5;
+                        font-weight: 500;
+                    }
+                }
+            }
+            .notice {
+                width: 640px;
+                @include mobile {
+                    width: 100%;
+                    margin-bottom: 10rem;
+                }
+                table {
+                    text-align: center;
+                    border-top: 2px solid #000;
+                    @include mobile {
+                        colgroup {
+                            display: none;
+                        }
+                    }
+                    tr {
+                        border-bottom: 1px solid #e1e1e1;
+                        &.new {
+                            td {
+                                &.icon {
+                                    font-size: 20px;
+                                    color: #fe5600;
+                                    font-weight: bold;
+                                    @include mobile {
+                                        font-size: 3rem;
+                                    }
+                                }
+                                &.tit {
+                                    a {
+                                        font-weight: 700;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    td {
+                        padding: 15px 0;
+                        font-size: 16px;
+                        @include mobile {
+                            padding: 3.4rem 0;
+                            &.icon {
+                                width: 3rem;
+                            }
+                        }
+                        &.tag {
+                            font-size: 12px;
+                            color: #707070;
+                            @include mobile {
+                                width: 12rem;
+                            }
+                            span {
+                                display: inline-block;
+                                width: 60px;
+                                padding: 5px 0;
+                                background: #f8f8f8;
+                                border-radius: 2px;
+                                @include mobile {
+                                    width: auto;
+                                    font-size: 2.4rem;
+                                    line-height: 4.6rem;
+                                    padding: 0 2rem;
+                                }
+                            }
+                        }
+                        &.tit {
+                            a {
+                                display: block;
+                                white-space: nowrap;
+                                text-overflow: ellipsis;
+                                overflow: hidden;
+                                text-align: left;
+                                @include mobile {
+                                    font-size: 2.4rem;
+                                    line-height: 3.6rem;
+                                }
+                            }
+                        }
+                        &.date {
+                            color: #707070;
+                            @include mobile {
+                                width: 15rem;
+                                text-align: right;
+                                font-size: 2.6rem;
+                            }
+                        }
+                    }
+                }
+            }
+            .service {
+                width: 470px;
+                @include mobile {
+                    width: 100%;
+                }
+                ul {
+                    display: flex;
+                    @include justify-content(space-between);
+                    li {
+                        text-align: center;
+                        width: 50%;
+                        border: 2px solid #c4c4c4;
+                        &:first-child {
+                            border-right: none;
+                            @include mobile {
+                                a {
+                                    i {
+                                        &:first-child {
+                                            img {
+                                                height: 8rem;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        &:last-child {
+                            @include mobile {
+                                a {
+                                    i {
+                                        &:first-child {
+                                            img {
+                                                height: 6rem;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        a {
+                            display: flex;
+                            flex-direction: column;
+                            padding: 40px 0;
+                            @include mobile {
+                                padding: 7.6rem 0 6rem 0;
+                            }
+                            i {
+                                display: inline-block;
+                                font-size: 22px;
+                                font-weight: bold;
+                                @include mobile {
+                                    font-size: 3.4rem;
+                                    line-height: 5rem;
+                                }
+                                &:first-child {
+                                    height: 80px;
+                                    @include mobile {
+                                        height: 8.8rem;
+                                        margin-bottom: 2.8rem;
+                                    }
+                                }
+                            }
+                            span {
+                                font-size: 18px;
+                                line-height: 1.4;
+                                margin-top: 12px;
+                                @include mobile {
+                                    font-size: 2.6rem;
+                                    line-height: 3.8rem;
+                                    margin-top: 2rem;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        //Common Title
+        h5 {
+            &.comm_tit {
+                font-size: 28px;
+                font-weight: 700;
+                margin-bottom: 7px;
+                @include mobile {
+                    font-size: 4rem;
+                    margin-bottom: 0;
+                    line-height: 6rem;
+                }
+                > a {
+                    display: inline-block;
+                    padding-right: 20px;
+                    background: url(../images/main/tit_arrow.svg) no-repeat right center;
+                    background-size:12px;
+                    @include mobile {
+                        padding-right: 5rem;
+                        background-size: 2rem;
+                    }
+                }
+            }
+        }
+    }
+}

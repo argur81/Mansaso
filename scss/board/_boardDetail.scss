@@ -1,0 +1,377 @@
+#container{
+    &.boardDetail{
+        @include mobile{
+            margin-top:3rem;
+        }
+        article{
+            width:910px;
+            margin:0 auto;
+            padding-top:33px;
+            @include mobile{
+                width:100%;
+                padding:0 4rem 0;
+            }
+            h2{
+                &.subTit{
+                    text-align:center;
+                    font-size:36px;
+                    margin-bottom:47px;
+                    @include mobile{
+                        margin-top:3.4rem;
+                        font-size:4rem;
+                        margin-bottom:5rem;
+                    }
+                }
+            }
+            .detail{
+                padding-bottom:58px;
+                display: flex;
+                flex-direction: column;
+                @include mobile{
+                    padding-bottom:9rem;
+                }
+                .txtBox{
+                    display:flex;
+                    @include justify-content(space-between);
+                    align-items:flex-end;
+                    margin-bottom:30px;
+                    @include mobile{
+                        margin-bottom:0;
+                        align-items:center;
+                    }
+                    .txt{
+                        text-align: left;
+                        font-size: 16px;
+                        span{
+                            font-size: 18px;
+                            display:block;
+                            @include mobile{
+                                font-size:2rem;
+                            }
+                            &.box{
+                                display: inline-block;
+                                text-align: center;
+                                width: 88px;
+                                line-height: 30px;
+                                border:1px solid #b2b2b2;
+                                border-radius: 3px;
+                                background: #f8f8f8;
+                                @include mobile{
+                                    width:13.2rem;
+                                    line-height:4.7rem;
+                                    font-size:2.4rem;
+                                }
+                            }
+                        }
+                        h5{
+                            padding:13px 0;
+                            &.eventTit{
+                                font-size:24px;
+                                @include mobile{
+                                    font-size:3rem;
+                                    padding:1.9rem 0;
+                                }
+                            }
+                            &.promotionTit{
+                                font-size:20px;
+                                @include mobile{
+                                    font-size:3rem;
+                                    padding:2.2rem 0 2.3rem;
+                                }
+                            }
+                        }
+                        i{
+                            display:block;
+                            &.eventDate{
+                                font-size:18px;
+                                @include mobile{
+                                    font-size:2.4rem;
+                                    margin-bottom:3.8rem;
+                                }
+                            }
+                            &.promotionDate{
+                                font-size:16px;
+                                @include mobile{
+                                    font-size:1.6rem;
+                                    margin-bottom:2.8rem;
+                                }
+                            }
+                        }
+                    }
+                    .btn{
+                        a{
+                            display:inline-block;
+                            width:148px;
+                            line-height:44px;
+                            background:#ff5600;
+                            color:#fff;
+                            font-size:18px;
+                            border-radius:3px;
+                            text-align:center;
+                            @include mobile{
+                                width:18.4rem;
+                                line-height:5.7rem;
+                                font-size:2.4rem;
+                            }
+                        }
+                        &.share{
+                            position: relative;
+                            a{
+                                width: 45px;
+                                height: 45px;
+                                border: 2px solid #e6e6e6;
+                                background: none;
+                                .mo{
+                                    display: none;
+                                }
+                                @include mobile{
+                                    width:6.3rem;
+                                    height:6.3rem;
+                                    .mo{
+                                        display: block
+                                    }
+                                    .pc{
+                                        display: none
+                                    }
+                                }
+                                img{
+                                    @include absolute-align-Center;
+                                    @include mobile{
+                                        width:4rem;
+                                        height:3.6rem;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                .evtBtn{
+                margin-top:15px;
+                text-align:right;
+                @include mobile{
+                    margin-top:5.4rem;
+                }
+                >a{
+                    display: inline-block;
+                    width: 150px;
+                    line-height: 45px;
+                    background: #363636;
+                    color: #fff;
+                    border-radius: 3px;
+                    text-align: center;
+                    font-size: 18px;
+                    margin-bottom:22px;
+                    @include mobile{
+                        width: 100%;
+                        line-height:10.3rem;
+                        font-size:3.4rem;
+                        margin-bottom:0;
+                    }
+                }
+            }
+            }.imgBox{
+                width: 100%;
+                height: 452px;
+                border-radius: 5px;
+                @include mobile{
+                    height:60.3rem;
+                    margin-bottom:0;
+                }
+            }
+            .boardSlider{
+                width: 100%;
+                text-align: left;
+                margin-bottom: 90px;
+                @include mobile{
+                    margin-bottom: 0;
+                }
+                h2{
+                    &.tit{
+                        font-size: 24px;
+                        font-weight: bold;
+                        padding: 30px 0;
+                        @include mobile{
+                            font-size:3.6rem;
+                            padding:1.2rem 0 4.4rem;
+                        }
+                    }
+                }
+                .swiper-wrapper{
+                    .content{
+                        font-size: 16px;
+                        .colorList{
+                            width: 290px;
+                            height: 130px;
+                            padding: 20px;
+                            margin-bottom: 20px;
+                            @include mobile{
+                                width: 100%;
+                                height:25rem;
+                                padding:3.5rem 3.7rem;
+                                margin-bottom:4.5rem;
+                            }
+                            &.noDate{
+                                padding: 30px 20px;
+                                @include mobile{
+                                    padding:3.5rem 3.7rem;
+                                }
+                                .bg_tit{
+                                    padding: 10px 0;
+                                    @include mobile{
+                                        font-size:2.4rem;
+                                        padding:3rem 0 2.5rem;
+                                    }
+                                }
+                            }
+                            &.rightImg{
+                                .bg_tit{
+                                    padding-top: 15px;
+                                }
+                            }
+                            .bg_tag{
+                                font-size: 14.6px;
+                                @include mobile{
+                                    font-size:2.4rem;
+                                }
+                            }
+                            .bg_tit{
+                                font-size: 16.2px;
+                                font-weight: bold;
+                                line-height: 1.3;
+                                padding: 5px 0;
+                                @include mobile{
+                                    font-size:2.4rem;
+                                    padding:3rem 0 2.5rem;
+                                }
+                            }
+                            .bg_date{
+                                font-size: 13px;
+                                @include mobile{
+                                    font-size:2.4rem;
+                                }
+                            }
+                        }
+                    }
+                    .dday{
+                        display:block;
+                        color: #ff5600;
+                        font-weight: bold;
+                        @include mobile{
+                            display: none;
+                        }
+                    }
+                    .mo_dday{
+                        font-size: 34px;
+                        color: #ff5600;
+                        font-weight: bold;
+                        display: none;
+                        @include mobile{
+                            display: inline-block;
+                            margin-right:2rem;
+                            font-size:3.4rem;
+                        }
+                    }
+                    .tit{
+                        display:block;
+                        font-size:18px;
+                        font-weight:bold;
+                        padding:15px 0;
+                        white-space:nowrap; 
+                        text-overflow:ellipsis; 
+                        overflow:hidden;
+                        @include mobile{
+                            display: inline;
+                            font-size:3.4rem;
+                            padding:0;
+                        }
+                    }
+                    .date{
+                        @include mobile{
+                            font-size:2.4rem;
+                            margin-top:3.5rem;
+                            margin-bottom:9.2rem;
+                            display: block;
+                        }
+                    }
+                }
+                .ctrl{
+                    position: absolute;
+                    top: 20px;
+                    right: 0;
+                    @include mobile{
+                        top:0;
+                    }
+                    a{
+                        position: relative;
+                        display: inline-block;
+                        width: 41px;
+                        height: 41px;
+                        border: 2px solid #e6e6e6;
+                        border-radius: 50%;
+                        &:first-child{
+                            margin-right: 15px;
+                            @include mobile{
+                                margin-right:1.2rem;
+                            } 
+                        }
+                        img{
+                            @include absolute-align-Center;
+                        }
+                        @include mobile{
+                            width:6rem;
+                            height:6rem;
+                            img{
+                                width:2.1rem;
+                                height:2.8rem;
+                            }
+                        }
+                    
+                    }
+                }
+            }
+            .line{
+                text-indent: -9999px;
+                width: 100%;
+                height: 1px;
+                background: #e6e6e6;
+                @include mobile{
+                    display: none;
+                }
+            }
+            .boardBtn{
+                display:block;
+                width:314px;
+                line-height:57px;
+                font-size:18px;
+                border:2px solid #e6e6e6;
+                border-radius:3px;
+                margin:0 auto 105px;
+                text-align:center;
+                @include mobile{
+                    width: 100%;
+                    line-height:10.3rem;
+                    font-size:3.4rem;
+                    margin-bottom:13.5rem;
+                }
+                &.orgBtn{
+                    background: #ff5600;
+                    border: none;
+                    font-size: 18px;
+                    color: #fff;
+                    margin-top:23px;
+                    @include mobile{
+                        margin-top:0;
+                        font-size:3.4rem;
+                    }
+                }
+            }
+            .eventSlide{
+                .txtList{
+                    @include mobile{
+                        display:none;
+                    }
+                }
+            }
+        }
+    }
+}
